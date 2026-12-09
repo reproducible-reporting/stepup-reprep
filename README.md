@@ -12,7 +12,6 @@ SPDX-License-Identifier: LGPL-3.0-or-later
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22024042.svg)](https://doi.org/10.5281/zenodo.22024042)
 ![PyPI - Python Version](https://img.shields.io/pypi/pyversions/stepup-reprep)
 ![LGPL-3 License](https://img.shields.io/badge/License-LGPL_v3-blue.svg)
-[![CodeFactor](https://www.codefactor.io/repository/github/reproducible-reporting/stepup-reprep/badge)](https://www.codefactor.io/repository/github/reproducible-reporting/stepup-reprep)
 
 <!-- snipwise.md BEGIN abstract -->
 StepUp RepRep is the publication build tool
